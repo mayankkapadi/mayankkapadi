@@ -64,7 +64,7 @@ I am actively seeking new opportunities in the domain of Computer Science in ord
 
 </p>
 
-Feel Free to contact me for any Colloborations 👯 or any other doubts 💬.
+Feel Free to contact me for any Colloborations or any other doubts 💬.
 
 <!--
 **mayankkapadi/mayankkapadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
